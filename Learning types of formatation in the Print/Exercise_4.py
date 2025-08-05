@@ -1,0 +1,2 @@
+num1 = int(input('Digite um numero: '))  # Asks the user to enter a number and converts it to an integer
+print('O quadrado desse numeoro é {}'.format(num1**2))  # Prints the square of the entered number

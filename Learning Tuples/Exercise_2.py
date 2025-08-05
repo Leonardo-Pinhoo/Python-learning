@@ -1,0 +1,2 @@
+paises = 'Brasil','Paraguai', 'Uruguai', 'México'  # Creates a tuple with four country names
+paises[1] = 'Colômbia'  # Tries to change the second item to 'Colômbia' (this will cause an error because tuples are immutable)
